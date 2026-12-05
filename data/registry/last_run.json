@@ -1,10 +1,10 @@
 {
- "startedAt": "2026-12-04T20:52:20+00:00",
- "finishedAt": "2026-12-04T21:20:23+00:00",
+ "startedAt": "2026-12-05T07:48:46+00:00",
+ "finishedAt": "2026-12-05T08:18:38+00:00",
  "online": true,
- "total": 4841,
- "new": 7,
- "changed": 344,
+ "total": 4837,
+ "new": 2,
+ "changed": 346,
  "sources": [
   {
    "source": "kosaf_univ",
@@ -89,8 +89,8 @@
    "source": "board",
    "label": "대학·재단·지자체 게시판 250곳",
    "ok": true,
-   "count": 955,
-   "mode": "성공 224 / 실패 26"
+   "count": 946,
+   "mode": "성공 225 / 실패 25"
   },
   {
    "source": "gov24",
@@ -316,7 +316,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 32
+    "count": 30
    },
    {
     "name": "상명대학교 서울",
@@ -566,7 +566,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 7
+    "count": 0
    },
    {
     "name": "서울여자대학교",
@@ -1116,7 +1116,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 22
+    "count": 20
    },
    {
     "name": "청주대학교",
@@ -1145,7 +1145,7 @@
     "url": "https://www.deu.ac.kr/www/deu-scholarship.do",
     "enabled": true,
     "verified": false,
-    "ok": false,
+    "ok": true,
     "count": 0
    },
    {
@@ -5476,7 +5476,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 1
+    "count": 0
    },
    {
     "name": "한국장학재단 연합생활관",
@@ -5705,7 +5705,7 @@
     "url": "https://www.ccn.ac.kr/scholarship",
     "enabled": true,
     "verified": false,
-    "ok": true,
+    "ok": false,
     "count": 0
    },
    {
@@ -5885,8 +5885,8 @@
     "url": "https://www.ync.ac.kr/kor/CMS/Board/Board.do?mCode=MN214",
     "enabled": true,
     "verified": false,
-    "ok": false,
-    "count": 0
+    "ok": true,
+    "count": 4
    },
    {
     "name": "용인예술과학대학교",
@@ -6386,7 +6386,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 7
+    "count": 6
    },
    {
     "name": "계명문화대학교",
