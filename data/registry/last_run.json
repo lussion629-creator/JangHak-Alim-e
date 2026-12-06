@@ -1,10 +1,10 @@
 {
- "startedAt": "2026-12-06T07:35:58+00:00",
- "finishedAt": "2026-12-06T08:03:22+00:00",
+ "startedAt": "2026-12-06T20:32:59+00:00",
+ "finishedAt": "2026-12-06T21:03:54+00:00",
  "online": true,
- "total": 4837,
+ "total": 4826,
  "new": 1,
- "changed": 349,
+ "changed": 340,
  "sources": [
   {
    "source": "kosaf_univ",
@@ -89,7 +89,7 @@
    "source": "board",
    "label": "대학·재단·지자체 게시판 250곳",
    "ok": true,
-   "count": 945,
+   "count": 933,
    "mode": "성공 224 / 실패 26"
   },
   {
@@ -295,7 +295,7 @@
     "url": "https://www.sejong.ac.kr/kor/intro/notice7.do",
     "enabled": true,
     "verified": false,
-    "ok": false,
+    "ok": true,
     "count": 0
    },
    {
@@ -326,7 +326,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 7
+    "count": 4
    },
    {
     "name": "한성대학교",
@@ -355,7 +355,7 @@
     "url": "https://www.catholic.ac.kr/ko/campuslife/notice.do?mode=list&srCategoryId=21",
     "enabled": true,
     "verified": true,
-    "ok": true,
+    "ok": false,
     "count": 0
    },
    {
@@ -735,8 +735,8 @@
     "url": "http://kscms.ks.ac.kr/kor/CMS/Board/Board.do?mCode=MN094",
     "enabled": true,
     "verified": false,
-    "ok": true,
-    "count": 9
+    "ok": false,
+    "count": 0
    },
    {
     "name": "호서대학교 아산/천안",
@@ -5905,7 +5905,7 @@
     "url": "https://www.wsu.ac.kr/board/index.jsp?code=college0204",
     "enabled": true,
     "verified": false,
-    "ok": false,
+    "ok": true,
     "count": 0
    },
    {
