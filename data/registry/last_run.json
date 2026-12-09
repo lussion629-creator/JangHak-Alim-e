@@ -1,10 +1,10 @@
 {
- "startedAt": "2026-12-08T18:30:21+00:00",
- "finishedAt": "2026-12-08T19:04:24+00:00",
+ "startedAt": "2026-12-09T11:25:01+00:00",
+ "finishedAt": "2026-12-09T11:52:46+00:00",
  "online": true,
- "total": 4833,
- "new": 29,
- "changed": 346,
+ "total": 4843,
+ "new": 27,
+ "changed": 348,
  "sources": [
   {
    "source": "kosaf_univ",
@@ -89,8 +89,8 @@
    "source": "board",
    "label": "대학·재단·지자체 게시판 250곳",
    "ok": true,
-   "count": 931,
-   "mode": "성공 222 / 실패 28"
+   "count": 946,
+   "mode": "성공 223 / 실패 27"
   },
   {
    "source": "gov24",
@@ -176,7 +176,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 15
+    "count": 16
    },
    {
     "name": "고려대학교 서울",
@@ -226,7 +226,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 3
+    "count": 5
    },
    {
     "name": "건국대학교 서울",
@@ -326,7 +326,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 2
+    "count": 3
    },
    {
     "name": "한성대학교",
@@ -336,7 +336,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 6
+    "count": 3
    },
    {
     "name": "숭실대학교",
@@ -466,7 +466,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 41
+    "count": 42
    },
    {
     "name": "가천대학교 글로벌/메디컬",
@@ -516,7 +516,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 12
+    "count": 13
    },
    {
     "name": "경기대학교 수원/서울",
@@ -566,7 +566,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 0
+    "count": 5
    },
    {
     "name": "서울여자대학교",
@@ -736,7 +736,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 9
+    "count": 10
    },
    {
     "name": "호서대학교 아산/천안",
@@ -845,8 +845,8 @@
     "url": "https://www.kmou.ac.kr/kmou/na/ntt/selectNttList.do?mi=5691&bbsId=10004365",
     "enabled": true,
     "verified": true,
-    "ok": false,
-    "count": 0
+    "ok": true,
+    "count": 7
    },
    {
     "name": "서울교육대학교",
@@ -1006,7 +1006,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 1
+    "count": 2
    },
    {
     "name": "계명대학교",
@@ -1046,7 +1046,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 9
+    "count": 11
    },
    {
     "name": "인제대학교 김해",
@@ -1116,7 +1116,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 20
+    "count": 19
    },
    {
     "name": "청주대학교",
@@ -1126,7 +1126,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 6
+    "count": 8
    },
    {
     "name": "한국기술교육대학교",
@@ -5726,7 +5726,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 6
+    "count": 7
    },
    {
     "name": "대구대학교",
@@ -5736,7 +5736,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 5
+    "count": 4
    },
    {
     "name": "대구예술대학교",
@@ -5826,7 +5826,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 2
+    "count": 1
    },
    {
     "name": "세종사이버대학교",
@@ -5856,7 +5856,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 2
+    "count": 1
    },
    {
     "name": "숭실사이버대학교",
@@ -6116,7 +6116,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 8
+    "count": 7
    },
    {
     "name": "신안산대학교",
@@ -6296,7 +6296,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 13
+    "count": 12
    },
    {
     "name": "서울장신대학교",
@@ -6396,7 +6396,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 11
+    "count": 12
    },
    {
     "name": "광주보건대학교",
@@ -6496,7 +6496,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 3
+    "count": 2
    },
    {
     "name": "서울디지털대학교",
@@ -6586,7 +6586,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 9
+    "count": 8
    },
    {
     "name": "인천재능대학교",
