@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-23T22:58:15+00:00",
- "finishedAt": "2026-12-23T23:33:53+00:00",
+ "startedAt": "2026-12-25T06:01:33+00:00",
+ "finishedAt": "2026-12-25T06:34:24+00:00",
  "online": true,
- "total": 4855,
- "new": 5,
- "changed": 334,
+ "total": 4802,
+ "new": 21,
+ "changed": 333,
  "sources": [
   {
    "source": "kosaf_univ",
    "label": "한국장학재단 대학생",
    "ok": true,
    "count": 1944,
-   "mode": "seed"
+   "mode": "online"
   },
   {
    "source": "kosaf_high",
    "label": "한국장학재단 고등학생",
    "ok": true,
    "count": 1228,
-   "mode": "seed"
+   "mode": "online"
   },
   {
    "source": "kosaf_abroad",
@@ -89,8 +89,8 @@
    "source": "board",
    "label": "대학·재단·지자체 게시판 250곳",
    "ok": true,
-   "count": 970,
-   "mode": "성공 218 / 실패 32"
+   "count": 912,
+   "mode": "성공 214 / 실패 36"
   },
   {
    "source": "gov24",
@@ -110,7 +110,7 @@
    "source": "dreamspon",
    "label": "드림스폰 공개 목록(원본 링크로 연결)",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "mode": "online"
   }
  ],
@@ -146,7 +146,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 8
+    "count": 9
    },
    {
     "name": "국민대학교",
@@ -175,8 +175,8 @@
     "url": "https://www.yonsei.ac.kr/bbs/sc/58/artclList.do?layout=unknown&findClSeq=257",
     "enabled": true,
     "verified": true,
-    "ok": true,
-    "count": 24
+    "ok": false,
+    "count": 0
    },
    {
     "name": "고려대학교 서울",
@@ -266,7 +266,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 16
+    "count": 14
    },
    {
     "name": "숙명여자대학교",
@@ -306,7 +306,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 7
+    "count": 5
    },
    {
     "name": "명지대학교 인문/자연",
@@ -326,7 +326,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 8
+    "count": 7
    },
    {
     "name": "한성대학교",
@@ -386,7 +386,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 4
+    "count": 5
    },
    {
     "name": "성공회대학교",
@@ -405,8 +405,8 @@
     "url": "https://www.knsu.ac.kr/knsu/unilife/notice.do",
     "enabled": true,
     "verified": false,
-    "ok": false,
-    "count": 0
+    "ok": true,
+    "count": 3
    },
    {
     "name": "인하대학교",
@@ -466,7 +466,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 38
+    "count": 37
    },
    {
     "name": "가천대학교 글로벌/메디컬",
@@ -476,7 +476,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 37
+    "count": 36
    },
    {
     "name": "한신대학교",
@@ -485,8 +485,8 @@
     "url": "https://www.hs.ac.kr/bbs/kor/275/artclList.do?layout=unknown",
     "enabled": true,
     "verified": true,
-    "ok": true,
-    "count": 14
+    "ok": false,
+    "count": 0
    },
    {
     "name": "신한대학교",
@@ -516,7 +516,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 22
+    "count": 20
    },
    {
     "name": "경기대학교 수원/서울",
@@ -585,8 +585,8 @@
     "url": "https://www.skuniv.ac.kr/notice",
     "enabled": true,
     "verified": false,
-    "ok": true,
-    "count": 5
+    "ok": false,
+    "count": 0
    },
    {
     "name": "대진대학교",
@@ -655,8 +655,8 @@
     "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5",
     "enabled": true,
     "verified": false,
-    "ok": true,
-    "count": 2
+    "ok": false,
+    "count": 0
    },
    {
     "name": "충남대학교",
@@ -735,8 +735,8 @@
     "url": "http://kscms.ks.ac.kr/kor/CMS/Board/Board.do?mCode=MN094",
     "enabled": true,
     "verified": false,
-    "ok": true,
-    "count": 9
+    "ok": false,
+    "count": 0
    },
    {
     "name": "호서대학교 아산/천안",
@@ -1045,8 +1045,8 @@
     "url": "https://www3.chosun.ac.kr/scho/2138/subview.do",
     "enabled": true,
     "verified": false,
-    "ok": false,
-    "count": 0
+    "ok": true,
+    "count": 10
    },
    {
     "name": "인제대학교 김해",
@@ -1096,7 +1096,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 43
+    "count": 42
    },
    {
     "name": "목원대학교",
@@ -1116,7 +1116,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 16
+    "count": 12
    },
    {
     "name": "청주대학교",
@@ -1226,7 +1226,7 @@
     "enabled": true,
     "verified": true,
     "ok": true,
-    "count": 1
+    "count": 2
    },
    {
     "name": "상지대학교",
@@ -5816,7 +5816,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 10
+    "count": 9
    },
    {
     "name": "선학유피대학원대학교",
@@ -5836,7 +5836,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 7
+    "count": 5
    },
    {
     "name": "세한대학교",
@@ -6095,7 +6095,7 @@
     "url": "https://www.snjc.ac.kr/swcn_board/notice_list.php?qcate=%EC%9E%A5%ED%95%99/%EB%8C%80%EC%B6%9C",
     "enabled": true,
     "verified": false,
-    "ok": true,
+    "ok": false,
     "count": 0
    },
    {
@@ -6205,8 +6205,8 @@
     "url": "https://www.af.ac.kr/board/post/list.do?boardUid=ff808081944e945801945e1c9f4c03d6&menuUid=ff80808193e179bd0193e1ff6e0b01b4",
     "enabled": true,
     "verified": false,
-    "ok": false,
-    "count": 0
+    "ok": true,
+    "count": 1
    },
    {
     "name": "한양사이버대학교",
@@ -6236,7 +6236,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 6
+    "count": 5
    },
    {
     "name": "경민대학교",
@@ -6265,8 +6265,8 @@
     "url": "https://www.daedong.ac.kr/www/CMS/Board/Board.do?mCode=MN082",
     "enabled": true,
     "verified": false,
-    "ok": true,
-    "count": 3
+    "ok": false,
+    "count": 0
    },
    {
     "name": "동양미래대학교",
@@ -6396,7 +6396,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 13
+    "count": 14
    },
    {
     "name": "광주보건대학교",
@@ -6596,7 +6596,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 6
+    "count": 5
    },
    {
     "name": "장로회신학대학교",
