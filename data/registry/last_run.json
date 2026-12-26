@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-25T22:57:17+00:00",
- "finishedAt": "2026-12-25T23:32:02+00:00",
+ "startedAt": "2026-12-26T05:54:50+00:00",
+ "finishedAt": "2026-12-26T06:33:31+00:00",
  "online": true,
- "total": 4797,
- "new": 1,
- "changed": 329,
+ "total": 4735,
+ "new": 0,
+ "changed": 296,
  "sources": [
   {
    "source": "kosaf_univ",
    "label": "한국장학재단 대학생",
    "ok": true,
    "count": 1944,
-   "mode": "seed"
+   "mode": "online"
   },
   {
    "source": "kosaf_high",
    "label": "한국장학재단 고등학생",
    "ok": true,
    "count": 1228,
-   "mode": "seed"
+   "mode": "online"
   },
   {
    "source": "kosaf_abroad",
@@ -89,8 +89,8 @@
    "source": "board",
    "label": "대학·재단·지자체 게시판 250곳",
    "ok": true,
-   "count": 905,
-   "mode": "성공 214 / 실패 36"
+   "count": 823,
+   "mode": "성공 207 / 실패 43"
   },
   {
    "source": "gov24",
@@ -475,8 +475,8 @@
     "url": "https://www.gachon.ac.kr/kor/1146/subview.do",
     "enabled": true,
     "verified": true,
-    "ok": true,
-    "count": 36
+    "ok": false,
+    "count": 0
    },
    {
     "name": "한신대학교",
@@ -485,8 +485,8 @@
     "url": "https://www.hs.ac.kr/bbs/kor/275/artclList.do?layout=unknown",
     "enabled": true,
     "verified": true,
-    "ok": true,
-    "count": 14
+    "ok": false,
+    "count": 0
    },
    {
     "name": "신한대학교",
@@ -566,7 +566,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 8
+    "count": 0
    },
    {
     "name": "서울여자대학교",
@@ -585,8 +585,8 @@
     "url": "https://www.skuniv.ac.kr/notice",
     "enabled": true,
     "verified": false,
-    "ok": true,
-    "count": 5
+    "ok": false,
+    "count": 0
    },
    {
     "name": "대진대학교",
@@ -605,7 +605,7 @@
     "url": "https://www.ptu.ac.kr/www/478/subview.do",
     "enabled": true,
     "verified": false,
-    "ok": true,
+    "ok": false,
     "count": 0
    },
    {
@@ -625,8 +625,8 @@
     "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/list.action?bbs_cde=1&menu_idx=67",
     "enabled": true,
     "verified": true,
-    "ok": true,
-    "count": 3
+    "ok": false,
+    "count": 0
    },
    {
     "name": "충북대학교",
@@ -1225,8 +1225,8 @@
     "url": "https://www.cku.ac.kr/cku_kr/5787/subview.do",
     "enabled": true,
     "verified": true,
-    "ok": true,
-    "count": 2
+    "ok": false,
+    "count": 0
    },
    {
     "name": "상지대학교",
@@ -5435,8 +5435,8 @@
     "url": "https://www.sanhakfund.or.kr/client/board/notice_list.asp",
     "enabled": true,
     "verified": true,
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0
    },
    {
     "name": "수림재단",
@@ -5836,7 +5836,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 5
+    "count": 4
    },
    {
     "name": "세한대학교",
@@ -6205,8 +6205,8 @@
     "url": "https://www.af.ac.kr/board/post/list.do?boardUid=ff808081944e945801945e1c9f4c03d6&menuUid=ff80808193e179bd0193e1ff6e0b01b4",
     "enabled": true,
     "verified": false,
-    "ok": false,
-    "count": 0
+    "ok": true,
+    "count": 1
    },
    {
     "name": "한양사이버대학교",
@@ -6265,8 +6265,8 @@
     "url": "https://www.daedong.ac.kr/www/CMS/Board/Board.do?mCode=MN082",
     "enabled": true,
     "verified": false,
-    "ok": true,
-    "count": 3
+    "ok": false,
+    "count": 0
    },
    {
     "name": "동양미래대학교",
@@ -6486,7 +6486,7 @@
     "enabled": true,
     "verified": false,
     "ok": true,
-    "count": 10
+    "count": 0
    },
    {
     "name": "서영대학교",
